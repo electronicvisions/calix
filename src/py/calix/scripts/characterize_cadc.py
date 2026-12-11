@@ -23,7 +23,7 @@ def main(connection: StatefulConnection,
     cadc_result = cadc.calibrate(connection)
 
     calibration = CADCCharacterization(
-        np.linspace(args.start_value, args.stop_value, args.n_steps) * pq.V)
+        np.linspace(start_value, stop_value, n_steps) * pq.V)
     calib_result = calibration.run(connection)
 
     # Perform linear fit
